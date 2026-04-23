@@ -1,0 +1,10 @@
+# Credenciales y archivos sensibles
+*.csv
+terraform.tfvars
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Archivos temporales y de bloqueo
+.terraform.lock.hcl
+.~lock.*
